@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #fafafa;
+    color: #333;
+}
+
+header {
+    background-color: #009879;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 22px;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    background: linear-gradient(to right, #009879, #00bfa5);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 32px;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: white;
+    color: #009879;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.form-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.form-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.form-box {
+    background: white;
+    padding: 25px;
+    width: 300px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+.form-box input, .form-box button {
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.form-box button {
+    background-color: #009879;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.match-section {
+    background: #e7f9f5;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#matchOutput {
+    margin-top: 20px;
+    padding: 10px;
+    font-family: monospace;
+    white-space: pre-wrap;
+}
+
+footer {
+    background: #009879;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}

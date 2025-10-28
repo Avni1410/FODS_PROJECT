@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Donation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 🌟 Navigation Bar -->
+    <header>
+        <h1>Food Donation System</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#add">Add Data</a>
+            <a href="#match">Match</a>
+        </nav>
+    </header>
+
+    <!-- 🏠 Hero Section -->
+    <section id="home" class="hero">
+        <h2>Connecting Restaurants with NGOs</h2>
+        <p>Together, we can reduce food waste and feed the needy.</p>
+        <button onclick="scrollToSection('add')">Get Started</button>
+    </section>
+
+    <!-- 🧾 Add NGO & Restaurant Forms -->
+    <section id="add" class="form-section">
+        <h2>Add Data</h2>
+
+        <div class="form-container">
+            <div class="form-box">
+                <h3>Add NGO</h3>
+                <form id="ngoForm">
+                    <input type="text" placeholder="NGO Name" required>
+                    <input type="text" placeholder="Location" required>
+                    <input type="number" placeholder="Required Quantity" required>
+                    <input type="text" placeholder="Focus Area (e.g., Food for Homeless)" required>
+                    <button type="submit">Add NGO</button>
+                </form>
+            </div>
+
+            <div class="form-box">
+                <h3>Add Restaurant</h3>
+                <form id="restaurantForm">
+                    <input type="text" placeholder="Restaurant Name" required>
+                    <input type="text" placeholder="Location" required>
+                    <input type="number" placeholder="Food Quantity" required>
+                    <input type="text" placeholder="Food Type (e.g., Vegetarian)" required>
+                    <button type="submit">Add Restaurant</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🔄 Match Simulation -->
+    <section id="match" class="match-section">
+        <h2>Food Matching Simulation</h2>
+        <button id="matchBtn">Run Matching Algorithm</button>
+        <div id="matchOutput"></div>
+    </section>
+
+    <footer>
+        <p>© 2025 Food Donation System | Built by Avni</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
